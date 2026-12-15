@@ -1,42 +1,42 @@
 # Subscription source status / 订阅来源状态
 
-Checked (UTC): 2026-12-14T06:14:48Z
+Checked (UTC): 2026-12-15T04:48:57Z
 
 Published this run: yes
 
-Last successful publication (UTC): 2026-12-14T06:14:48Z
+Last successful publication (UTC): 2026-12-15T04:48:57Z
 
 Status describes fetching and parsing only. Node connectivity has not been tested.
 状态仅表示获取与解析结果，不代表节点可连接。
 
 | Source | Format | Status | Parsed entries | HTTP | Detail | Requests |
 | --- | --- | --- | ---: | ---: | --- | ---: |
-| Mfuu | v2ray | parsed | 131 | 200 | — | 1 |
+| Mfuu | v2ray | parsed | 130 | 200 | — | 1 |
 | Anaer | clash | parsed | 1773 | 200 | — | 1 |
 | Pojiezhiyuanjun | v2ray | parsed | 149 | 200 | — | 1 |
-| Ermaozi | clash | parsed | 338 | 200 | — | 1 |
-| Ermaozi | v2ray | parsed | 362 | 200 | — | 1 |
+| Ermaozi | clash | parsed | 342 | 200 | — | 1 |
+| Ermaozi | v2ray | parsed | 356 | 200 | — | 1 |
 | Learnhard-cn | clash | parsed | 28 | 200 | — | 1 |
 | Learnhard-cn | v2ray | parsed | 8 | 200 | — | 1 |
-| OpenRunner | clash | parsed | 18 | 200 | — | 2 |
-| Xrayfree | clash | parsed | 101 | 200 | — | 1 |
-| Xrayfree | v2ray | parsed | 101 | 200 | — | 1 |
-| Zhuhai Free Nodes | clash | parsed | 37 | 200 | — | 1 |
-| Zhuhai Free Nodes | v2ray | parsed | 9 | 200 | — | 1 |
-| Free18 | clash | parsed | 274 | 200 | — | 1 |
-| Free18 | v2ray | parsed | 274 | 200 | — | 1 |
+| OpenRunner | clash | parsed | 20 | 200 | — | 2 |
+| Xrayfree | clash | parsed | 46 | 200 | — | 1 |
+| Xrayfree | v2ray | parsed | 46 | 200 | — | 1 |
+| Zhuhai Free Nodes | clash | parsed | 29 | 200 | — | 1 |
+| Zhuhai Free Nodes | v2ray | parsed | 6 | 200 | — | 1 |
+| Free18 | clash | parsed | 161 | 200 | — | 1 |
+| Free18 | v2ray | parsed | 161 | 200 | — | 1 |
 | Free Nodes | v2ray | parsed | 61 | 200 | — | 1 |
 
 Detailed fetch attempts and last usable URLs: [health.json](health.json).
 
 The merged totals exclude duplicate entries and blacklisted Clash endpoints.
 
-Merged Clash entries: 2541; V2Ray entries: 1044.
+Merged Clash entries: 2366; V2Ray entries: 866.
 
 | Format | Previously published entries | This attempt |
 | --- | ---: | ---: |
-| clash | 2864 | 2541 |
-| v2ray | 877 | 1044 |
+| clash | 2541 | 2366 |
+| v2ray | 1044 | 866 |
 
 Minimum retained ratio: 0.5.
 

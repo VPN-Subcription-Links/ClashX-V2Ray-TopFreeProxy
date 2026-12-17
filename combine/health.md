@@ -1,18 +1,18 @@
 # Subscription source status / 订阅来源状态
 
-Checked (UTC): 2026-12-17T14:58:32Z
+Checked (UTC): 2026-12-17T20:25:24Z
 
 Published this run: yes
 
-Last successful publication (UTC): 2026-12-17T14:58:32Z
+Last successful publication (UTC): 2026-12-17T20:25:24Z
 
 Status describes fetching and parsing only. Node connectivity has not been tested.
 状态仅表示获取与解析结果，不代表节点可连接。
 
 | Source | Format | Status | Parsed entries | HTTP | Detail | Requests |
 | --- | --- | --- | ---: | ---: | --- | ---: |
-| Mfuu | v2ray | parsed | 177 | 200 | — | 1 |
-| Anaer | clash | parsed | 2413 | 200 | — | 1 |
+| Mfuu | v2ray | parsed | 348 | 200 | — | 1 |
+| Anaer | clash | parsed | 1770 | 200 | — | 1 |
 | Pojiezhiyuanjun | v2ray | parsed | 149 | 200 | — | 1 |
 | Ermaozi | clash | parsed | 421 | 200 | — | 1 |
 | Ermaozi | v2ray | parsed | 431 | 200 | — | 1 |
@@ -31,12 +31,12 @@ Detailed fetch attempts and last usable URLs: [health.json](health.json).
 
 The merged totals exclude duplicate entries and blacklisted Clash endpoints.
 
-Merged Clash entries: 3325; V2Ray entries: 1241.
+Merged Clash entries: 2725; V2Ray entries: 1414.
 
 | Format | Previously published entries | This attempt |
 | --- | ---: | ---: |
-| clash | 3297 | 3325 |
-| v2ray | 1236 | 1241 |
+| clash | 3325 | 2725 |
+| v2ray | 1241 | 1414 |
 
 Minimum retained ratio: 0.5.
 

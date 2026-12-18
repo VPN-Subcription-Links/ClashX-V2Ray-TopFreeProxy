@@ -1,28 +1,28 @@
 # Subscription source status / 订阅来源状态
 
-Checked (UTC): 2026-12-18T04:52:45Z
+Checked (UTC): 2026-12-18T14:50:09Z
 
 Published this run: yes
 
-Last successful publication (UTC): 2026-12-18T04:52:45Z
+Last successful publication (UTC): 2026-12-18T14:50:09Z
 
 Status describes fetching and parsing only. Node connectivity has not been tested.
 状态仅表示获取与解析结果，不代表节点可连接。
 
 | Source | Format | Status | Parsed entries | HTTP | Detail | Requests |
 | --- | --- | --- | ---: | ---: | --- | ---: |
-| Mfuu | v2ray | parsed | 349 | 200 | — | 1 |
+| Mfuu | v2ray | parsed | 352 | 200 | — | 1 |
 | Anaer | clash | parsed | 1770 | 200 | — | 1 |
 | Pojiezhiyuanjun | v2ray | parsed | 149 | 200 | — | 1 |
-| Ermaozi | clash | parsed | 420 | 200 | — | 1 |
-| Ermaozi | v2ray | parsed | 435 | 200 | — | 1 |
+| Ermaozi | clash | parsed | 380 | 200 | — | 1 |
+| Ermaozi | v2ray | parsed | 442 | 200 | — | 1 |
 | Learnhard-cn | clash | parsed | 28 | 200 | — | 1 |
 | Learnhard-cn | v2ray | parsed | 8 | 200 | — | 1 |
 | OpenRunner | clash | parsed | 19 | 200 | — | 1 |
 | Xrayfree | clash | parsed | 115 | 200 | — | 1 |
 | Xrayfree | v2ray | parsed | 115 | 200 | — | 1 |
-| Zhuhai Free Nodes | clash | parsed | 30 | 200 | — | 1 |
-| Zhuhai Free Nodes | v2ray | parsed | 3 | 200 | — | 1 |
+| Zhuhai Free Nodes | clash | parsed | 32 | 200 | — | 1 |
+| Zhuhai Free Nodes | v2ray | parsed | 15 | 200 | — | 1 |
 | Free18 | clash | parsed | 517 | 200 | — | 1 |
 | Free18 | v2ray | parsed | 517 | 200 | — | 1 |
 | Free Nodes | v2ray | parsed | 61 | 200 | — | 1 |
@@ -31,12 +31,12 @@ Detailed fetch attempts and last usable URLs: [health.json](health.json).
 
 The merged totals exclude duplicate entries and blacklisted Clash endpoints.
 
-Merged Clash entries: 2868; V2Ray entries: 1586.
+Merged Clash entries: 2832; V2Ray entries: 1608.
 
 | Format | Previously published entries | This attempt |
 | --- | ---: | ---: |
-| clash | 2725 | 2868 |
-| v2ray | 1414 | 1586 |
+| clash | 2868 | 2832 |
+| v2ray | 1586 | 1608 |
 
 Minimum retained ratio: 0.5.
 

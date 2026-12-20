@@ -1,42 +1,42 @@
 # Subscription source status / 订阅来源状态
 
-Checked (UTC): 2026-12-20T04:33:26Z
+Checked (UTC): 2026-12-20T14:13:58Z
 
 Published this run: yes
 
-Last successful publication (UTC): 2026-12-20T04:33:26Z
+Last successful publication (UTC): 2026-12-20T14:13:58Z
 
 Status describes fetching and parsing only. Node connectivity has not been tested.
 状态仅表示获取与解析结果，不代表节点可连接。
 
 | Source | Format | Status | Parsed entries | HTTP | Detail | Requests |
 | --- | --- | --- | ---: | ---: | --- | ---: |
-| Mfuu | v2ray | parsed | 272 | 200 | — | 1 |
+| Mfuu | v2ray | parsed | 273 | 200 | — | 1 |
 | Anaer | clash | parsed | 1770 | 200 | — | 1 |
 | Pojiezhiyuanjun | v2ray | parsed | 149 | 200 | — | 1 |
-| Ermaozi | clash | parsed | 443 | 200 | — | 1 |
-| Ermaozi | v2ray | parsed | 481 | 200 | — | 1 |
+| Ermaozi | clash | parsed | 379 | 200 | — | 1 |
+| Ermaozi | v2ray | parsed | 450 | 200 | — | 1 |
 | Learnhard-cn | clash | parsed | 28 | 200 | — | 1 |
 | Learnhard-cn | v2ray | parsed | 8 | 200 | — | 1 |
 | OpenRunner | clash | parsed | 20 | 200 | — | 1 |
 | Xrayfree | clash | parsed | 280 | 200 | — | 1 |
 | Xrayfree | v2ray | parsed | 280 | 200 | — | 1 |
-| Zhuhai Free Nodes | clash | parsed | 31 | 200 | — | 1 |
-| Zhuhai Free Nodes | v2ray | parsed | 18 | 200 | — | 1 |
-| Free18 | clash | parsed | 418 | 200 | — | 1 |
-| Free18 | v2ray | parsed | 418 | 200 | — | 1 |
+| Zhuhai Free Nodes | clash | parsed | 38 | 200 | — | 1 |
+| Zhuhai Free Nodes | v2ray | parsed | 14 | 200 | — | 1 |
+| Free18 | clash | parsed | 539 | 200 | — | 1 |
+| Free18 | v2ray | parsed | 539 | 200 | — | 1 |
 | Free Nodes | v2ray | parsed | 61 | 200 | — | 1 |
 
 Detailed fetch attempts and last usable URLs: [health.json](health.json).
 
 The merged totals exclude duplicate entries and blacklisted Clash endpoints.
 
-Merged Clash entries: 2920; V2Ray entries: 1626.
+Merged Clash entries: 3011; V2Ray entries: 1713.
 
 | Format | Previously published entries | This attempt |
 | --- | ---: | ---: |
-| clash | 2842 | 2920 |
-| v2ray | 1510 | 1626 |
+| clash | 2920 | 3011 |
+| v2ray | 1626 | 1713 |
 
 Minimum retained ratio: 0.5.
 

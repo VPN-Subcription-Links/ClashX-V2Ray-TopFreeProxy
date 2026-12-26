@@ -1,8 +1,8 @@
 # Subscription source status / 订阅来源状态
 
-Checked (UTC): 2026-12-26T14:47:46Z
+Checked (UTC): 2026-12-26T19:59:30Z
 
-Published this run: yes
+Published this run: no; previous outputs retained
 
 Last successful publication (UTC): 2026-12-26T14:47:46Z
 
@@ -11,8 +11,8 @@ Status describes fetching and parsing only. Node connectivity has not been teste
 
 | Source | Format | Status | Parsed entries | HTTP | Detail | Requests |
 | --- | --- | --- | ---: | ---: | --- | ---: |
-| Mfuu | v2ray | parsed | 189 | 200 | — | 1 |
-| Anaer | clash | parsed | 2406 | 200 | — | 1 |
+| Mfuu | v2ray | parsed | 79 | 200 | — | 1 |
+| Anaer | clash | parsed | 268 | 200 | — | 1 |
 | Pojiezhiyuanjun | v2ray | parsed | 149 | 200 | — | 1 |
 | Ermaozi | clash | parsed | 553 | 200 | — | 1 |
 | Ermaozi | v2ray | parsed | 420 | 200 | — | 1 |
@@ -21,8 +21,8 @@ Status describes fetching and parsing only. Node connectivity has not been teste
 | OpenRunner | clash | parsed | 26 | 200 | — | 1 |
 | Xrayfree | clash | parsed | 18 | 200 | — | 1 |
 | Xrayfree | v2ray | parsed | 18 | 200 | — | 1 |
-| Zhuhai Free Nodes | clash | parsed | 28 | 200 | — | 1 |
-| Zhuhai Free Nodes | v2ray | parsed | 2 | 200 | — | 1 |
+| Zhuhai Free Nodes | clash | parsed | 29 | 200 | — | 1 |
+| Zhuhai Free Nodes | v2ray | parsed | 5 | 200 | — | 1 |
 | Free18 | clash | parsed | 4 | 200 | — | 1 |
 | Free18 | v2ray | parsed | 4 | 200 | — | 1 |
 | Free Nodes | v2ray | parsed | 61 | 200 | — | 1 |
@@ -31,14 +31,18 @@ Detailed fetch attempts and last usable URLs: [health.json](health.json).
 
 The merged totals exclude duplicate entries and blacklisted Clash endpoints.
 
-Merged Clash entries: 3021; V2Ray entries: 796.
+Merged Clash entries: 908; V2Ray entries: 722.
 
 | Format | Previously published entries | This attempt |
 | --- | ---: | ---: |
-| clash | 3002 | 3021 |
-| v2ray | 747 | 796 |
+| clash | 3021 | 908 |
+| v2ray | 796 | 722 |
 
 Minimum retained ratio: 0.5.
+
+## Refresh errors / 刷新错误
+
+* clash entries dropped from 3021 to 908; minimum retained ratio is 0.5. Preserving both subscriptions; verify source failures or use --min-retained-ratio 0 for an intentional reduction.
 
 Mihomo configuration validation: passed.
 

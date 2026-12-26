@@ -1,28 +1,28 @@
 # Subscription source status / 订阅来源状态
 
-Checked (UTC): 2026-12-26T05:27:37Z
+Checked (UTC): 2026-12-26T14:47:46Z
 
 Published this run: yes
 
-Last successful publication (UTC): 2026-12-26T05:27:37Z
+Last successful publication (UTC): 2026-12-26T14:47:46Z
 
 Status describes fetching and parsing only. Node connectivity has not been tested.
 状态仅表示获取与解析结果，不代表节点可连接。
 
 | Source | Format | Status | Parsed entries | HTTP | Detail | Requests |
 | --- | --- | --- | ---: | ---: | --- | ---: |
-| Mfuu | v2ray | parsed | 186 | 200 | — | 1 |
+| Mfuu | v2ray | parsed | 189 | 200 | — | 1 |
 | Anaer | clash | parsed | 2406 | 200 | — | 1 |
 | Pojiezhiyuanjun | v2ray | parsed | 149 | 200 | — | 1 |
-| Ermaozi | clash | parsed | 529 | 200 | — | 1 |
-| Ermaozi | v2ray | parsed | 370 | 200 | — | 1 |
+| Ermaozi | clash | parsed | 553 | 200 | — | 1 |
+| Ermaozi | v2ray | parsed | 420 | 200 | — | 1 |
 | Learnhard-cn | clash | parsed | 28 | 200 | — | 1 |
 | Learnhard-cn | v2ray | parsed | 8 | 200 | — | 1 |
 | OpenRunner | clash | parsed | 26 | 200 | — | 1 |
 | Xrayfree | clash | parsed | 18 | 200 | — | 1 |
 | Xrayfree | v2ray | parsed | 18 | 200 | — | 1 |
-| Zhuhai Free Nodes | clash | parsed | 34 | 200 | — | 1 |
-| Zhuhai Free Nodes | v2ray | parsed | 5 | 200 | — | 1 |
+| Zhuhai Free Nodes | clash | parsed | 28 | 200 | — | 1 |
+| Zhuhai Free Nodes | v2ray | parsed | 2 | 200 | — | 1 |
 | Free18 | clash | parsed | 4 | 200 | — | 1 |
 | Free18 | v2ray | parsed | 4 | 200 | — | 1 |
 | Free Nodes | v2ray | parsed | 61 | 200 | — | 1 |
@@ -31,12 +31,12 @@ Detailed fetch attempts and last usable URLs: [health.json](health.json).
 
 The merged totals exclude duplicate entries and blacklisted Clash endpoints.
 
-Merged Clash entries: 3002; V2Ray entries: 747.
+Merged Clash entries: 3021; V2Ray entries: 796.
 
 | Format | Previously published entries | This attempt |
 | --- | ---: | ---: |
-| clash | 3053 | 3002 |
-| v2ray | 813 | 747 |
+| clash | 3002 | 3021 |
+| v2ray | 747 | 796 |
 
 Minimum retained ratio: 0.5.
 

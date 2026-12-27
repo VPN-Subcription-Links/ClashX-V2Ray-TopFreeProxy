@@ -1,6 +1,6 @@
 # Subscription source status / 订阅来源状态
 
-Checked (UTC): 2026-12-27T05:15:24Z
+Checked (UTC): 2026-12-27T15:13:29Z
 
 Published this run: no; previous outputs retained
 
@@ -11,18 +11,18 @@ Status describes fetching and parsing only. Node connectivity has not been teste
 
 | Source | Format | Status | Parsed entries | HTTP | Detail | Requests |
 | --- | --- | --- | ---: | ---: | --- | ---: |
-| Mfuu | v2ray | parsed | 219 | 200 | — | 1 |
+| Mfuu | v2ray | parsed | 216 | 200 | — | 1 |
 | Anaer | clash | parsed | 268 | 200 | — | 1 |
 | Pojiezhiyuanjun | v2ray | parsed | 149 | 200 | — | 1 |
-| Ermaozi | clash | parsed | 598 | 200 | — | 1 |
-| Ermaozi | v2ray | parsed | 426 | 200 | — | 1 |
+| Ermaozi | clash | parsed | 538 | 200 | — | 1 |
+| Ermaozi | v2ray | parsed | 417 | 200 | — | 1 |
 | Learnhard-cn | clash | parsed | 28 | 200 | — | 1 |
 | Learnhard-cn | v2ray | parsed | 8 | 200 | — | 1 |
 | OpenRunner | clash | parsed | 26 | 200 | — | 1 |
 | Xrayfree | clash | parsed | 26 | 200 | — | 1 |
 | Xrayfree | v2ray | parsed | 26 | 200 | — | 1 |
-| Zhuhai Free Nodes | clash | parsed | 27 | 200 | — | 1 |
-| Zhuhai Free Nodes | v2ray | parsed | 3 | 200 | — | 1 |
+| Zhuhai Free Nodes | clash | parsed | 35 | 200 | — | 1 |
+| Zhuhai Free Nodes | v2ray | parsed | 11 | 200 | — | 1 |
 | Free18 | clash | parsed | 4 | 200 | — | 1 |
 | Free18 | v2ray | parsed | 4 | 200 | — | 1 |
 | Free Nodes | v2ray | parsed | 61 | 200 | — | 1 |
@@ -31,18 +31,18 @@ Detailed fetch attempts and last usable URLs: [health.json](health.json).
 
 The merged totals exclude duplicate entries and blacklisted Clash endpoints.
 
-Merged Clash entries: 956; V2Ray entries: 821.
+Merged Clash entries: 907; V2Ray entries: 817.
 
 | Format | Previously published entries | This attempt |
 | --- | ---: | ---: |
-| clash | 3021 | 956 |
-| v2ray | 796 | 821 |
+| clash | 3021 | 907 |
+| v2ray | 796 | 817 |
 
 Minimum retained ratio: 0.5.
 
 ## Refresh errors / 刷新错误
 
-* clash entries dropped from 3021 to 956; minimum retained ratio is 0.5. Preserving both subscriptions; verify source failures or use --min-retained-ratio 0 for an intentional reduction.
+* clash entries dropped from 3021 to 907; minimum retained ratio is 0.5. Preserving both subscriptions; verify source failures or use --min-retained-ratio 0 for an intentional reduction.
 
 Mihomo configuration validation: passed.
 

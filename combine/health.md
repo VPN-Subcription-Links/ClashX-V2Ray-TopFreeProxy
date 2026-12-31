@@ -1,42 +1,42 @@
 # Subscription source status / 订阅来源状态
 
-Checked (UTC): 2026-12-30T21:57:09Z
+Checked (UTC): 2026-12-31T05:51:26Z
 
 Published this run: yes
 
-Last successful publication (UTC): 2026-12-30T21:57:09Z
+Last successful publication (UTC): 2026-12-31T05:51:26Z
 
 Status describes fetching and parsing only. Node connectivity has not been tested.
 状态仅表示获取与解析结果，不代表节点可连接。
 
 | Source | Format | Status | Parsed entries | HTTP | Detail | Requests |
 | --- | --- | --- | ---: | ---: | --- | ---: |
-| Mfuu | v2ray | parsed | 156 | 200 | — | 1 |
+| Mfuu | v2ray | parsed | 155 | 200 | — | 1 |
 | Anaer | clash | parsed | 1874 | 200 | — | 1 |
 | Pojiezhiyuanjun | v2ray | parsed | 149 | 200 | — | 1 |
-| Ermaozi | clash | parsed | 586 | 200 | — | 1 |
-| Ermaozi | v2ray | parsed | 440 | 200 | — | 1 |
+| Ermaozi | clash | parsed | 526 | 200 | — | 1 |
+| Ermaozi | v2ray | parsed | 384 | 200 | — | 1 |
 | Learnhard-cn | clash | parsed | 28 | 200 | — | 1 |
 | Learnhard-cn | v2ray | parsed | 8 | 200 | — | 1 |
-| OpenRunner | clash | parsed | 29 | 200 | — | 1 |
+| OpenRunner | clash | parsed | 22 | 200 | — | 1 |
 | Xrayfree | clash | parsed | 17 | 200 | — | 1 |
 | Xrayfree | v2ray | parsed | 17 | 200 | — | 1 |
-| Zhuhai Free Nodes | clash | parsed | 32 | 200 | — | 1 |
-| Zhuhai Free Nodes | v2ray | parsed | 5 | 200 | — | 1 |
+| Zhuhai Free Nodes | clash | parsed | 42 | 200 | — | 1 |
+| Zhuhai Free Nodes | v2ray | parsed | 3 | 200 | — | 1 |
 | Free18 | clash | parsed | 4 | 200 | — | 1 |
 | Free18 | v2ray | parsed | 4 | 200 | — | 1 |
-| Free Nodes | v2ray | parsed | 20 | 200 | — | 1 |
+| Free Nodes | v2ray | parsed | 18 | 200 | — | 1 |
 
 Detailed fetch attempts and last usable URLs: [health.json](health.json).
 
 The merged totals exclude duplicate entries and blacklisted Clash endpoints.
 
-Merged Clash entries: 2524; V2Ray entries: 745.
+Merged Clash entries: 2481; V2Ray entries: 684.
 
 | Format | Previously published entries | This attempt |
 | --- | ---: | ---: |
-| clash | 1890 | 2524 |
-| v2ray | 745 | 745 |
+| clash | 2524 | 2481 |
+| v2ray | 745 | 684 |
 
 Minimum retained ratio: 0.5.
 

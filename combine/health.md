@@ -1,42 +1,42 @@
 # Subscription source status / 订阅来源状态
 
-Checked (UTC): 2027-01-01T06:15:07Z
+Checked (UTC): 2027-01-01T16:30:18Z
 
 Published this run: yes
 
-Last successful publication (UTC): 2027-01-01T06:15:07Z
+Last successful publication (UTC): 2027-01-01T16:30:18Z
 
 Status describes fetching and parsing only. Node connectivity has not been tested.
 状态仅表示获取与解析结果，不代表节点可连接。
 
 | Source | Format | Status | Parsed entries | HTTP | Detail | Requests |
 | --- | --- | --- | ---: | ---: | --- | ---: |
-| Mfuu | v2ray | parsed | 158 | 200 | — | 1 |
+| Mfuu | v2ray | parsed | 162 | 200 | — | 1 |
 | Anaer | clash | parsed | 1835 | 200 | — | 1 |
 | Pojiezhiyuanjun | v2ray | parsed | 149 | 200 | — | 1 |
-| Ermaozi | clash | parsed | 552 | 200 | — | 1 |
-| Ermaozi | v2ray | parsed | 385 | 200 | — | 1 |
+| Ermaozi | clash | parsed | 531 | 200 | — | 1 |
+| Ermaozi | v2ray | parsed | 411 | 200 | — | 1 |
 | Learnhard-cn | clash | parsed | 28 | 200 | — | 1 |
 | Learnhard-cn | v2ray | parsed | 8 | 200 | — | 1 |
 | OpenRunner | clash | parsed | 19 | 200 | — | 1 |
 | Xrayfree | clash | parsed | 12 | 200 | — | 1 |
 | Xrayfree | v2ray | parsed | 12 | 200 | — | 1 |
-| Zhuhai Free Nodes | clash | parsed | 33 | 200 | — | 1 |
-| Zhuhai Free Nodes | v2ray | parsed | 4 | 200 | — | 1 |
+| Zhuhai Free Nodes | clash | parsed | 32 | 200 | — | 1 |
+| Zhuhai Free Nodes | v2ray | parsed | 6 | 200 | — | 1 |
 | Free18 | clash | parsed | 4 | 200 | — | 1 |
 | Free18 | v2ray | parsed | 4 | 200 | — | 1 |
-| Free Nodes | v2ray | parsed | 19 | 200 | — | 1 |
+| Free Nodes | v2ray | parsed | 20 | 200 | — | 1 |
 
 Detailed fetch attempts and last usable URLs: [health.json](health.json).
 
 The merged totals exclude duplicate entries and blacklisted Clash endpoints.
 
-Merged Clash entries: 2447; V2Ray entries: 685.
+Merged Clash entries: 2435; V2Ray entries: 717.
 
 | Format | Previously published entries | This attempt |
 | --- | ---: | ---: |
-| clash | 2468 | 2447 |
-| v2ray | 688 | 685 |
+| clash | 2447 | 2435 |
+| v2ray | 685 | 717 |
 
 Minimum retained ratio: 0.5.
 

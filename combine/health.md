@@ -1,42 +1,42 @@
 # Subscription source status / 订阅来源状态
 
-Checked (UTC): 2026-12-31T16:11:24Z
+Checked (UTC): 2027-01-01T06:15:07Z
 
 Published this run: yes
 
-Last successful publication (UTC): 2026-12-31T16:11:24Z
+Last successful publication (UTC): 2027-01-01T06:15:07Z
 
 Status describes fetching and parsing only. Node connectivity has not been tested.
 状态仅表示获取与解析结果，不代表节点可连接。
 
 | Source | Format | Status | Parsed entries | HTTP | Detail | Requests |
 | --- | --- | --- | ---: | ---: | --- | ---: |
-| Mfuu | v2ray | parsed | 155 | 200 | — | 1 |
-| Anaer | clash | parsed | 1874 | 200 | — | 1 |
+| Mfuu | v2ray | parsed | 158 | 200 | — | 1 |
+| Anaer | clash | parsed | 1835 | 200 | — | 1 |
 | Pojiezhiyuanjun | v2ray | parsed | 149 | 200 | — | 1 |
-| Ermaozi | clash | parsed | 524 | 200 | — | 1 |
-| Ermaozi | v2ray | parsed | 384 | 200 | — | 1 |
+| Ermaozi | clash | parsed | 552 | 200 | — | 1 |
+| Ermaozi | v2ray | parsed | 385 | 200 | — | 1 |
 | Learnhard-cn | clash | parsed | 28 | 200 | — | 1 |
 | Learnhard-cn | v2ray | parsed | 8 | 200 | — | 1 |
-| OpenRunner | clash | parsed | 22 | 200 | — | 1 |
-| Xrayfree | clash | parsed | 17 | 200 | — | 1 |
-| Xrayfree | v2ray | parsed | 17 | 200 | — | 1 |
+| OpenRunner | clash | parsed | 19 | 200 | — | 1 |
+| Xrayfree | clash | parsed | 12 | 200 | — | 1 |
+| Xrayfree | v2ray | parsed | 12 | 200 | — | 1 |
 | Zhuhai Free Nodes | clash | parsed | 33 | 200 | — | 1 |
-| Zhuhai Free Nodes | v2ray | parsed | 5 | 200 | — | 1 |
+| Zhuhai Free Nodes | v2ray | parsed | 4 | 200 | — | 1 |
 | Free18 | clash | parsed | 4 | 200 | — | 1 |
 | Free18 | v2ray | parsed | 4 | 200 | — | 1 |
-| Free Nodes | v2ray | parsed | 20 | 200 | — | 1 |
+| Free Nodes | v2ray | parsed | 19 | 200 | — | 1 |
 
 Detailed fetch attempts and last usable URLs: [health.json](health.json).
 
 The merged totals exclude duplicate entries and blacklisted Clash endpoints.
 
-Merged Clash entries: 2468; V2Ray entries: 688.
+Merged Clash entries: 2447; V2Ray entries: 685.
 
 | Format | Previously published entries | This attempt |
 | --- | ---: | ---: |
-| clash | 2481 | 2468 |
-| v2ray | 684 | 688 |
+| clash | 2468 | 2447 |
+| v2ray | 688 | 685 |
 
 Minimum retained ratio: 0.5.
 
